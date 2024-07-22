@@ -95,6 +95,31 @@ So here the first field would be `B102` which translate to HOST_NAME in the fiel
 
 Now we are reading a new field, and we got like that until the end.
 
+Here is the fully parsed packet in a JSON format :
+```json
+{
+  "function_name": "VOIP_CONFIG",
+  "entry_count": 3,
+  "entries": {
+    "HOST_NAME": {
+      "dataset": {},
+      "type": "String",
+      "value": "https://www.gap.vivox.com/api2/"
+    },
+    "PASSWORD": {
+      "dataset": {},
+      "type": "String",
+      "value": ""
+    },
+    "USER_NAME": {
+      "dataset": {},
+      "type": "String",
+      "value": "aauser"
+    }
+  }
+}
+```
+
 ## Parsing different field types
 This is how you would parse *any* field type :
 
