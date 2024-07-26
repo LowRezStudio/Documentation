@@ -124,7 +124,7 @@ Here is the fully parsed packet in a JSON format :
 This is how you would parse *any* field type :
 
 - String: ID(2bytes) - Length(2bytes) - Data(nBytes)
-- Float: ID(2bytes) - Data(8bytes)
+- Float: ID(2bytes) - Data(4bytes)
 - Int: ID(2bytes) - Data(4bytes)
 - Dword: ID(2bytes) - Data(4bytes)
 - Word: ID(2bytes) - Data(2bytes)
